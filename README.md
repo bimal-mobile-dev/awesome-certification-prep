@@ -182,6 +182,7 @@ Cloud AI certifications change fast. Always check the current exam code.
 - [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) - Free, practical ML fundamentals.
 - [Practical Deep Learning for Coders](https://course.fast.ai/) - Free fast.ai course, code first.
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) - Useful for AI governance and risk questions.
+- [AI Cert Exams — Free Claude Certification Practice Test](https://aicertexams.com/free-claude-practice-test-no-signup) - Free 20-question, no-signup diagnostic test with explanations for Claude certifications (CCA-F/CCAR-F, CCA-P, CCDV-F, CCD-P).
 
 **Free readiness check** *(Edureify, our own tool)*: [All AI and ML tests](https://edureify.com/certification/artificial-intelligence-machine-learning?utm_source=github&utm_medium=repo&utm_campaign=gh_awesome-certification-prep_ai-ml)
 
